@@ -12,15 +12,23 @@ Plugin tema gelap resmi untuk **Google Antigravity App (`v2.42.0+`)** dan **Anti
 
 ## Cara Pasang di Antigravity App Desktop (`v2.42.0+`)
 
-Cukup **clone sekali** ke folder plugin global (tidak perlu generate ulang di lokal):
+Tanpa login — cukup install langsung lewat `agy` CLI **atau** `git clone` sekali ke folder plugin global:
 
-### macOS / Linux
+### Opsi 1: Langsung via `agy` CLI
+
+```bash
+agy plugin install https://github.com/serachan28/antigravity-cosmic-violet
+```
+
+### Opsi 2: `git clone` manual
+
+**macOS / Linux:**
 
 ```bash
 git clone https://github.com/serachan28/antigravity-cosmic-violet.git ~/.gemini/config/plugins/antigravity-cosmic-violet
 ```
 
-### Windows (PowerShell)
+**Windows (PowerShell):**
 
 ```powershell
 git clone https://github.com/serachan28/antigravity-cosmic-violet.git "$HOME\.gemini\config\plugins\antigravity-cosmic-violet"
@@ -40,7 +48,13 @@ agy plugin validate --strict ~/.gemini/config/plugins/antigravity-cosmic-violet
 
 ## Cara Pasang di Antigravity CLI (`v1.6.1+`)
 
-Salin file `cli-themes/cosmic-violet.json` ke `~/.gemini/antigravity-cli/themes/`:
+Langsung import dari GitHub di dalam CLI:
+
+```text
+/theme import https://github.com/serachan28/antigravity-cosmic-violet/blob/main/cli-themes/cosmic-violet.json
+```
+
+Atau salin file `cli-themes/cosmic-violet.json` secara manual ke `~/.gemini/antigravity-cli/themes/`:
 
 ```bash
 mkdir -p ~/.gemini/antigravity-cli/themes
