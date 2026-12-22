@@ -1,0 +1,62 @@
+{
+  "id": "cosmic-violet-anime",
+  "label": "Cosmic Violet (Anime)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0B0917",
+    "foreground": "#F3EEFF",
+    "primary": "#9D7BFF",
+    "primaryForeground": "#0B0917",
+    "codeForeground": "#67E8F9",
+    "sidebar": "#100C21",
+    "card": "#181230",
+    "homeGlow": "#9D7BFF38",
+    "border": "#F3EEFF1C",
+    "cardBorder": "#F3EEFF16",
+    "link": "#60A5FA",
+    "success": "#6EE7B7",
+    "warning": "#FCD34D",
+    "error": "#FB7185",
+    "sidebarStrong": "#090714",
+    "cardStrong": "#211A42",
+    "borderStrong": "#F3EEFF36",
+    "cardBorderStrong": "#F3EEFF2B"
+  },
+  "syntax": {
+    "comment": "#8E82B8",
+    "punctuation": "#B5A8D6",
+    "property": "#E879F9",
+    "deleted": "#FB7185",
+    "inserted": "#6EE7B7",
+    "tag": "#F472B6",
+    "constant": "#FCD34D",
+    "number": "#FCD34D",
+    "string": "#6EE7B7",
+    "attrName": "#93C5FD",
+    "builtin": "#67E8F9",
+    "operator": "#C4B5FD",
+    "variable": "#F3EEFF",
+    "attrValue": "#6EE7B7",
+    "keyword": "#C084FC",
+    "function": "#67E8F9",
+    "className": "#93C5FD",
+    "regex": "#F9A8D4"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/cosmic-violet-anime-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/cosmic-violet-anime-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.72
+    },
+    "chatColumn": {
+      "src": "assets/cosmic-violet-column.svg",
+      "rendering": "auto",
+      "opacity": 0.8
+    }
+  }
+}

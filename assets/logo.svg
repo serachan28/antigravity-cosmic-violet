@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="cv-logo-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E173B"/>
+      <stop offset="55%" stop-color="#120E24"/>
+      <stop offset="100%" stop-color="#0B0917"/>
+    </linearGradient>
+    <linearGradient id="cv-logo-ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9D7BFF"/>
+      <stop offset="50%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#E879F9"/>
+    </linearGradient>
+    <radialGradient id="cv-logo-glow" cx="50%" cy="50%" r="46%">
+      <stop offset="0%" stop-color="#9D7BFF" stop-opacity="0.38"/>
+      <stop offset="65%" stop-color="#60A5FA" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#0B0917" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="url(#cv-logo-bg)"/>
+  <rect x="11" y="11" width="106" height="106" rx="25" fill="none" stroke="url(#cv-logo-ring)" stroke-opacity="0.65" stroke-width="2.5"/>
+  <circle cx="64" cy="64" r="44" fill="url(#cv-logo-glow)"/>
+  <ellipse cx="64" cy="66" rx="40" ry="15" transform="rotate(-22 64 66)" fill="none" stroke="url(#cv-logo-ring)" stroke-width="3" stroke-linecap="round" stroke-dasharray="110 24"/>
+  <path d="M64 30 L71 53 L94 60 L71 67 L64 90 L57 67 L34 60 L57 53 Z" fill="#F3EEFF"/>
+  <path d="M64 39 L68.2 55.2 L84 60 L68.2 64.8 L64 81 L59.8 64.8 L44 60 L59.8 55.2 Z" fill="url(#cv-logo-ring)" opacity="0.65"/>
+  <circle cx="93" cy="40" r="3.5" fill="#67E8F9"/>
+  <circle cx="33" cy="84" r="2.8" fill="#E879F9"/>
+</svg>

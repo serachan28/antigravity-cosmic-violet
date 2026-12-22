@@ -1,0 +1,17 @@
+{
+  "name": "antigravity-cosmic-violet",
+  "displayName": "Cosmic Violet",
+  "description": "Cosmic Violet dark theme plugin for Google Antigravity App (v2.42.0+) and CLI (v1.6.1+), bundling both an Illustrated Anime edition and a lightweight Full Vector SVG edition with twinkling stars, comet ribbon, orbiting neon astronaut emblem, and WCAG AA contrast.",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Pancanaka",
+    "url": "https://soona.space"
+  },
+  "repository": "https://github.com/serachan28/antigravity-cosmic-violet",
+  "suggestedPrompts": [
+    "Switch to Cosmic Violet (Anime) or Cosmic Violet (Vector) under Plugins > Installed",
+    "How do I install the Cosmic Violet CLI color scheme?",
+    "Adjust wallpaper opacity or contrast for Cosmic Violet"
+  ]
+}
